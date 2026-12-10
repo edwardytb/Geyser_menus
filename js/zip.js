@@ -1,4 +1,4 @@
-/* Crea un archivo ZIP sin compresión (suficiente para un pack pequeño). */
+/* Crea un archivo ZIP sin compresión. */
 var CRC_TABLE = (function () {
   var t = [], c, n, k;
   for (n = 0; n < 256; n++) {
