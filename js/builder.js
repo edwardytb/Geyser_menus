@@ -1,8 +1,8 @@
-/* Lógica del pack: parchea chest_screen.json y arma el .mcpack. */
+/* Lógica del pack*/
 var UUID_PACK = "251e2345-8f80-4202-b0fd-3250bd0c08ca";
 var UUID_MODULO = "dace877c-5b69-4ce6-b002-055f9839217c";
 
-/* Busca los bloques del móvil y los cambia por los de PC. */
+/* Busca los bloques y los cambia por los de PC. */
 var BLOQUE_MOVIL = /\{\s*"requires": "\$pocket_screen",\s*"\$use_custom_pocket_toast": true,\s*"\$screen_content": "pocket_containers\.(\w+)"\s*\}/g;
 
 function parcharChest(texto) {
